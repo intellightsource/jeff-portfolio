@@ -47,7 +47,6 @@ Here is the folder structure of this app.
 ```bash
 modern-portfolio/
   |- components/
-    |-- Avatar.jsx
     |-- Bulb.jsx
     |-- CardLeft.jsx
     |-- CardRight.jsx
@@ -57,17 +56,13 @@ modern-portfolio/
     |-- Nav.jsx
     |-- ParticlesContainer.jsx
     |-- ProjectsBtn.jsx
-    |-- ServiceSlider.jsx
     |-- Socials.jsx
-    |-- TestimonialSlider.jsx
     |-- TopLeftImg.jsx
     |-- Transition.jsx
     |-- WorkSlider.jsx
   |- pages/
     |-- about/
     |-- contact/
-    |-- services/
-    |-- testimonials/
     |-- work/
     |-- _app.jsx
     |-- index.jsx
